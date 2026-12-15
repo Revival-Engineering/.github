@@ -6,17 +6,21 @@ We investigate, preserve, recover, and carefully evolve valuable software whose 
 
 ## Project catalogue
 
-This catalogue is maintained by the organization. Each approved revival project has its own independent repository. The shared lifecycle, governance, AAR, Evidence Register, and ADR standards are maintained separately in the `revival-methodology` repository.
+### Rubrics
 
-### Active projects
+| **Project** | **Domain focus** | **Description** | **Current candidates** | **Status** |
+|---|---|---|---|---|
+| **KDE & Desktop Legacy** | Desktop applications / KDE ecosystem | Reviving unmaintained or archived KDE applications while preserving user data, workflows, and C++/Qt lineage. | (KRecipes — recipe management)[https://github.com/Revival-Labs/krecipes] | `MIGRATE` |
+| **Science & Education (Sci-Tech)** | Research, engineering, teaching tools | Evidence-led revival of scientific software where reproducibility, model documentation, and validation matter. | None yet | — |
+| **Games & Game Engines** | Game engines, retro games, modding tools | Reimplementation or revival of classic engines, games, and content-creation tools, including educational simulators. | None yet | — |
+| **Media & Creative Tools** | Audio, video, graphics, content creation | Reviving abandoned editors, converters, and encoding tools with active user communities. | None yet | — |
+| **System Utilities & Security** | System management, backup, monitoring, security | Tools where stability, predictable behavior, and provenance are critical. | None yet | — |
+| **Communication & Collaboration** | Messengers, IRC/XMPP clients, shared editing | Reviving clients and collaboration tools that suffer from outdated protocols or lost maintainership. | None yet | — |
+| **Web & Cloud** | Web frameworks, CMS, forum/wiki engines | Legacy web software that needs security review and compatibility with modern browsers. | None yet | — |
+| **Data & Databases** | Visualization, ETL, database clients | Tools for working with data in scientific and corporate environments. | None yet | — |
+| **Methodology & Infrastructure** | Templates, governance, knowledge base | Internal Revival-Labs assets: project templates, documentation generators, candidate scoring, CI/CD. | (revival-methodology)[https://github.com/Revival-Labs/revival-methodology] |
 
-_No revival projects have been approved yet._
-
-### Candidates under evaluation
-
-| Project | Domain | Status | Original source |
-|---|---|---|---|
-| KRecipes | KDE desktop application / recipe management | `CANDIDATE` — research proposed; not yet approved | [KDE application page](https://apps.kde.org/krecipes/) · [KDE source repository](https://github.com/KDE/krecipes) |
+> **Note:** A project is listed under a rubric only after it has been entered into the catalogue as a candidate. The rubric describes the domain, not the approval status. Approval and lifecycle stage are tracked separately (see “How projects are handled” below).
 
 ### Preserved projects
 
